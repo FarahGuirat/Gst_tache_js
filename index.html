@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🌀 GestioNova ✨</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🌀 GestioNova</h1>
+            <p class="tagline">Transformez vos idées en réalisations</p>
+        </header>
+
+        <div class="glass-card">
+            <h2>✨ Nouveau Projet</h2>
+            <form id="project-form">
+                <div class="form-group">
+                    <label for="project-name">Nom du Projet</label>
+                    <input type="text" id="project-name" placeholder="Donnez un nom inspirant à votre projet..." required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="project-desc">Description</label>
+                    <textarea id="project-desc" rows="3" placeholder="Décrivez votre vision..."></textarea>
+                </div>
+                
+                <div class="form-group">
+                    <label for="start-date">Date de début</label>
+                    <input type="date" id="start-date" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="end-date">Date de fin</label>
+                    <input type="date" id="end-date">
+                </div>
+                
+                <div class="form-group">
+                    <label for="project-status">Statut du projet</label>
+                    <select id="project-status">
+                        <option value="en-cours">En cours</option>
+                        <option value="termine">Terminé</option>
+                        <option value="en-attente">En attente</option>
+                    </select>
+                </div>
+                
+                <button type="submit">Ajouter le Projet 🚀</button>
+            </form>
+        </div>
+
+        <div id="projects-list"></div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
